@@ -1,0 +1,645 @@
+{
+    "input_path": "OCR-Live/pan2.pdf",
+    "page_index": 0,
+    "page_count": 1,
+    "width": 1190,
+    "height": 1684,
+    "model_settings": {
+        "use_doc_preprocessor": true,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": true,
+        "use_ocr_for_image_block": true,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header_image",
+            "block_content": "20",
+            "block_bbox": [
+                591,
+                613,
+                678,
+                767
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    595.0,
+                    626.0
+                ],
+                [
+                    674.0,
+                    626.0
+                ],
+                [
+                    674.0,
+                    746.0
+                ],
+                [
+                    595.0,
+                    746.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "O",
+            "block_bbox": [
+                70,
+                760,
+                295,
+                968
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    79.0,
+                    778.0
+                ],
+                [
+                    287.0,
+                    778.0
+                ],
+                [
+                    287.0,
+                    951.0
+                ],
+                [
+                    79.0,
+                    951.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "स्थानी लेखा संख्या कोड\nPermanent Account Number Card\nICGPK1447F",
+            "block_bbox": [
+                286,
+                759,
+                789,
+                924
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    305.0,
+                    773.0
+                ],
+                [
+                    771.0,
+                    773.0
+                ],
+                [
+                    771.0,
+                    911.0
+                ],
+                [
+                    305.0,
+                    911.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "/ Name\nHEMANTH KUMAR",
+            "block_bbox": [
+                63,
+                966,
+                347,
+                1041
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    74.0,
+                    973.0
+                ],
+                [
+                    337.0,
+                    973.0
+                ],
+                [
+                    337.0,
+                    1035.0
+                ],
+                [
+                    74.0,
+                    1035.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "जन्म की तारीख/",
+            "block_bbox": [
+                67,
+                1142,
+                297,
+                1182
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    76.0,
+                    1146.0
+                ],
+                [
+                    289.0,
+                    1146.0
+                ],
+                [
+                    289.0,
+                    1179.0
+                ],
+                [
+                    76.0,
+                    1179.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Date of Birth",
+            "block_bbox": [
+                71,
+                1168,
+                233,
+                1202
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    77.0,
+                    1171.0
+                ],
+                [
+                    227.0,
+                    1171.0
+                ],
+                [
+                    227.0,
+                    1200.0
+                ],
+                [
+                    77.0,
+                    1200.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Him-4n/L-2",
+            "block_bbox": [
+                435,
+                1132,
+                636,
+                1201
+            ],
+            "block_id": 6,
+            "block_order": 5,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    443.0,
+                    1138.0
+                ],
+                [
+                    629.0,
+                    1138.0
+                ],
+                [
+                    629.0,
+                    1196.0
+                ],
+                [
+                    443.0,
+                    1196.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "09/09/1997",
+            "block_bbox": [
+                69,
+                1199,
+                243,
+                1240
+            ],
+            "block_id": 7,
+            "block_order": 6,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    76.0,
+                    1203.0
+                ],
+                [
+                    237.0,
+                    1203.0
+                ],
+                [
+                    237.0,
+                    1237.0
+                ],
+                [
+                    76.0,
+                    1237.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "हरताशर / Signature",
+            "block_bbox": [
+                408,
+                1202,
+                662,
+                1246
+            ],
+            "block_id": 8,
+            "block_order": 7,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    418.0,
+                    1206.0
+                ],
+                [
+                    653.0,
+                    1206.0
+                ],
+                [
+                    653.0,
+                    1243.0
+                ],
+                [
+                    418.0,
+                    1243.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "回",
+            "block_bbox": [
+                791,
+                763,
+                1122,
+                1106
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    804.0,
+                    792.0
+                ],
+                [
+                    1110.0,
+                    792.0
+                ],
+                [
+                    1110.0,
+                    1078.0
+                ],
+                [
+                    804.0,
+                    1078.0
+                ]
+            ]
+        }
+    ],
+    "doc_preprocessor_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_orientation_classify": true,
+            "use_doc_unwarping": true
+        },
+        "angle": 0
+    },
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 13,
+                "label": "header_image",
+                "score": 0.7071728110313416,
+                "coordinate": [
+                    591,
+                    613,
+                    678,
+                    767
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        595.0,
+                        626.0
+                    ],
+                    [
+                        674.0,
+                        626.0
+                    ],
+                    [
+                        674.0,
+                        746.0
+                    ],
+                    [
+                        595.0,
+                        746.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9277506470680237,
+                "coordinate": [
+                    70,
+                    760,
+                    295,
+                    968
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        79.0,
+                        778.0
+                    ],
+                    [
+                        287.0,
+                        778.0
+                    ],
+                    [
+                        287.0,
+                        951.0
+                    ],
+                    [
+                        79.0,
+                        951.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7628471255302429,
+                "coordinate": [
+                    286,
+                    759,
+                    789,
+                    924
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        305.0,
+                        773.0
+                    ],
+                    [
+                        771.0,
+                        773.0
+                    ],
+                    [
+                        771.0,
+                        911.0
+                    ],
+                    [
+                        305.0,
+                        911.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8221320509910583,
+                "coordinate": [
+                    63,
+                    966,
+                    347,
+                    1041
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        74.0,
+                        973.0
+                    ],
+                    [
+                        337.0,
+                        973.0
+                    ],
+                    [
+                        337.0,
+                        1035.0
+                    ],
+                    [
+                        74.0,
+                        1035.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5653178691864014,
+                "coordinate": [
+                    67,
+                    1142,
+                    297,
+                    1182
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        76.0,
+                        1146.0
+                    ],
+                    [
+                        289.0,
+                        1146.0
+                    ],
+                    [
+                        289.0,
+                        1179.0
+                    ],
+                    [
+                        76.0,
+                        1179.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5303711295127869,
+                "coordinate": [
+                    71,
+                    1168,
+                    233,
+                    1202
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        77.0,
+                        1171.0
+                    ],
+                    [
+                        227.0,
+                        1171.0
+                    ],
+                    [
+                        227.0,
+                        1200.0
+                    ],
+                    [
+                        77.0,
+                        1200.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7203496098518372,
+                "coordinate": [
+                    435,
+                    1132,
+                    636,
+                    1201
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        443.0,
+                        1138.0
+                    ],
+                    [
+                        629.0,
+                        1138.0
+                    ],
+                    [
+                        629.0,
+                        1196.0
+                    ],
+                    [
+                        443.0,
+                        1196.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6172866821289062,
+                "coordinate": [
+                    69,
+                    1199,
+                    243,
+                    1240
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        76.0,
+                        1203.0
+                    ],
+                    [
+                        237.0,
+                        1203.0
+                    ],
+                    [
+                        237.0,
+                        1237.0
+                    ],
+                    [
+                        76.0,
+                        1237.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.562017560005188,
+                "coordinate": [
+                    408,
+                    1202,
+                    662,
+                    1246
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        418.0,
+                        1206.0
+                    ],
+                    [
+                        653.0,
+                        1206.0
+                    ],
+                    [
+                        653.0,
+                        1243.0
+                    ],
+                    [
+                        418.0,
+                        1243.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9618982672691345,
+                "coordinate": [
+                    791,
+                    763,
+                    1122,
+                    1106
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        804.0,
+                        792.0
+                    ],
+                    [
+                        1110.0,
+                        792.0
+                    ],
+                    [
+                        1110.0,
+                        1078.0
+                    ],
+                    [
+                        804.0,
+                        1078.0
+                    ]
+                ]
+            }
+        ]
+    }
+}
